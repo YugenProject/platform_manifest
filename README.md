@@ -16,7 +16,7 @@ The manifest starts from the AOSP QPR2 project list and adds Yugen build, vendor
 ## Sync
 
 ```bash
-repo init -u https://github.com/YugenProject/platform_manifest.git -b 17.2 --git-lfs --no-shallow
+repo init -u https://github.com/YugenProject/platform_manifest.git -b 17.2 --git-lfs
 repo sync -c
 ```
 
