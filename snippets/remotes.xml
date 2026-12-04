@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="yugen"
+          fetch="https://github.com/"
+          revision="17.2" />
+  <remote name="lineage"
+          fetch="https://github.com/"
+          revision="lineage-24.0" />
+</manifest>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- AOSP QPR2 base with Yugen-owned compatibility patches. -->
+  <remove-project name="platform/build" />
+  <project path="build/make" name="YugenProject/platform_build" remote="yugen" revision="17.2">
+    <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
+    <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
+    <linkfile src="core" dest="build/core" />
+    <linkfile src="envsetup.sh" dest="build/envsetup.sh" />
+    <linkfile src="target" dest="build/target" />
+    <linkfile src="tools" dest="build/tools" />
+  </project>
+
+  <remove-project name="platform/build/soong" />
+  <project path="build/soong" name="YugenProject/platform_build_soong" remote="yugen" revision="17.2">
+    <linkfile src="root.bp" dest="Android.bp" />
+    <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
+  </project>
+
+  <remove-project name="platform/system/sepolicy" />
+  <project path="system/sepolicy" name="YugenProject/platform_system_sepolicy" remote="yugen" revision="17.2" />
+</manifest>
