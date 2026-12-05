@@ -48,7 +48,7 @@
 
   <!-- Additional tools and filesystem support. -->
   <project path="external/bash" name="LineageOS/android_external_bash" remote="lineage" />
-  <project path="external/chromium-webview" name="LineageOS/android_external_chromium-webview" remote="lineage" revision="main" />
+  <project path="external/chromium-webview" name="YugenProject/platform_external_chromium-webview" remote="yugen" revision="17.2" />
   <project path="external/chromium-webview/patches" name="LineageOS/android_external_chromium-webview_patches" remote="lineage" revision="main" groups="pdk">
     <linkfile src="os_pickup.bp" dest="external/chromium-webview/Android.bp" />
   </project>
