@@ -43,7 +43,7 @@
   <project path="packages/apps/SetupWizard" name="LineageOS/android_packages_apps_SetupWizard" remote="lineage" />
   <project path="packages/apps/SimpleDeviceConfig" name="LineageOS/android_packages_apps_SimpleDeviceConfig" remote="lineage" />
   <project path="packages/apps/SimpleSettingsConfig" name="LineageOS/android_packages_apps_SimpleSettingsConfig" remote="lineage" />
-  <project path="packages/apps/Twelve" name="LineageOS/android_packages_apps_Twelve" remote="lineage" />
+  <project path="packages/apps/Twelve" name="YugenProject/platform_packages_apps_Twelve" remote="yugen" revision="17.2" />
   <project path="packages/apps/Updater" name="LineageOS/android_packages_apps_Updater" remote="lineage" />
 
   <!-- Additional tools and filesystem support. -->
