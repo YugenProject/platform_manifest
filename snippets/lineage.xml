@@ -14,7 +14,7 @@
   <project path="vendor/custom" name="YugenProject/platform_vendor_custom" remote="yugen" revision="17.2" />
 
   <!-- Lineage SDK and hardware support. -->
-  <project path="lineage-sdk" name="LineageOS/android_lineage-sdk" remote="lineage" />
+  <project path="vendor/lineage-sdk" name="LineageOS/android_lineage-sdk" remote="lineage" />
   <project path="hardware/lineage/generic-ims" name="LineageOS/android_hardware_lineage_generic-ims" remote="lineage" />
   <project path="packages/resources/devicesettings" name="LineageOS/android_packages_resources_devicesettings" remote="lineage" />
   <project path="packages/overlays/Lineage" name="LineageOS/android_packages_overlays_Lineage" remote="lineage" />
