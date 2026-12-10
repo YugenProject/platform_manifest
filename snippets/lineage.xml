@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
+
+  <!-- LineageOS remote -->
+  <remote name="LineageOS"
+          fetch="https://github.com/LineageOS/"
+          review="https://review.lineageos.org/"
+          revision="refs/heads/lineage-24.0" />
+
   <!--
   SPDX-FileCopyrightText: The uwuAOSP Project
   SPDX-License-Identifier: Apache-2.0
