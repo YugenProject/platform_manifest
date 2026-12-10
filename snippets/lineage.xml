@@ -10,6 +10,7 @@
   <!-- LineageOS additions -->
   <project path="device/lineage/sepolicy" name="LineageOS/android_device_lineage_sepolicy" remote="lineageos" />
   <project path="external/bash" name="LineageOS/android_external_bash" revision="lineage-24.0" remote="lineageos" />
+  <remove-project name="platform/external/conscrypt" />
   <project path="external/conscrypt" name="LineageOS/android_external_conscrypt" groups="pdk" remote="lineageos" />
   <project path="external/htop" name="LineageOS/android_external_htop" revision="lineage-24.0" remote="lineageos" />
   <project path="external/libncurses" name="LineageOS/android_external_libncurses" revision="lineage-24.0" remote="lineageos" />
@@ -26,6 +27,7 @@
   <project path="packages/apps/FMRadio" name="LineageOS/android_packages_apps_FMRadio" revision="lineage-24.0" remote="lineageos" />
   <project path="packages/resources/devicesettings" name="LineageOS/android_packages_resources_devicesettings" revision="lineage-24.0" remote="lineageos" />
   <project path="prebuilts/extract-tools" name="LineageOS/android_prebuilts_extract-tools" clone-depth="1" remote="lineageos" />
+  <remove-project name="platform/system/ca-certificates" />
   <project path="system/ca-certificates" name="LineageOS/android_system_ca-certificates" groups="pdk" remote="lineageos" />
   <project path="tools/extract-utils" name="LineageOS/android_tools_extract-utils" remote="lineageos" />
   <project path="vendor/apn" name="LineageOS/android_vendor_apn" revision="main" remote="lineageos" />
@@ -135,6 +137,7 @@
   <project path="hardware/qcom-caf/thermal" name="LineageOS/android_hardware_qcom_thermal" groups="qcom,kaanapali-vendor" remote="lineageos" />
   <project path="hardware/qcom-caf/thermal-legacy-um" name="LineageOS/android_hardware_qcom_thermal" groups="qcom,lanai-vendor" revision="lineage-24.0-legacy-um" remote="lineageos" />
   <project path="hardware/qcom-caf/wlan" name="LineageOS/android_hardware_qcom_wlan" groups="qcom,kaanapali-wlan" revision="lineage-24.0-caf" remote="lineageos" />
+  <remove-project name="platform/hardware/qcom/wlan" />
   <project path="hardware/qcom/wlan" name="LineageOS/android_hardware_qcom_wlan" groups="qcom,qcom_wlan,pdk-qcom" remote="lineageos" />
   <project path="vendor/codeaurora/telephony" name="LineageOS/android_vendor_codeaurora_telephony" groups="qcom,qssi" remote="lineageos" />
   <project path="vendor/qcom/opensource/audio-hal/st-hal" name="LineageOS/android_vendor_qcom_opensource_audio-hal_st-hal" groups="qcom,lahaina" remote="lineageos" />
