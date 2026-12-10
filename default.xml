@@ -1116,4 +1116,6 @@
   </project>
   <!-- END open-source projects -->
 
+  <include name="snippets/webview.xml" />
+  <include name="snippets/lineage.xml" />
 </manifest>
