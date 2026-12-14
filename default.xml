@@ -1127,5 +1127,6 @@
   </project>
   <!-- END open-source projects -->
   <include name="snippets/lineage.xml" />
+  <include name="snippets/yugen.xml" />
 
 </manifest>
