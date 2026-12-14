@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
     <remove-project name="platform/external/conscrypt" />
+      <remove-project name="system/ca-certificates" />
+
 
   <!-- LineageOS additions -->
   <project path="device/lineage/sepolicy" name="PixelOS-External/android_device_lineage_sepolicy" remote="github" revision="refs/heads/seventeen-qpr2" />
