@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
     <remove-project name="platform/external/conscrypt" />
-      <remove-project name="system/ca-certificates" />
+      <remove-project name="android_system_ca-certificates" />
 
 
   <!-- LineageOS additions -->
