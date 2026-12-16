@@ -33,6 +33,8 @@
   <project path="hardware/google/pixel" name="PixelOS-17/android_hardware_google_pixel" groups="generic_fs,pixel,pdk-gs-arm,pdk-gs-imgtec,pdk-desktop" remote="github" revision="refs/heads/seventeen-qpr2" />
   <project path="hardware/google/pixel-sepolicy" name="PixelOS-17/android_hardware_google_pixel-sepolicy" groups="generic_fs,pixel,pdk-desktop" remote="github" revision="refs/heads/seventeen-qpr2" />
   <project path="system/sepolicy" name="PixelOS-17/android_system_sepolicy" groups="pdk" remote="github" revision="refs/heads/seventeen-qpr2" />
+  <project path="vendor/lineage" name="Yugen-AOSP-Staging/platform_vendor_lineage" remote="github" revision="refs/heads/seventeen-qpr2" />
+  <project path="vendor/custom" name="Yugen-AOSP-Staging/platform_vendor_custom" remote="github" revision="refs/heads/seventeen-qpr2"/>
 
 
    <!-- Inline kernel build -->
