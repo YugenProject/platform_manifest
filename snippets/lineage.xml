@@ -35,6 +35,8 @@
   <project path="system/sepolicy" name="PixelOS-17/android_system_sepolicy" groups="pdk" remote="github" revision="refs/heads/seventeen-qpr2" />
   <project path="vendor/lineage" name="Yugen-AOSP-Staging/platform_vendor_lineage" remote="github" revision="refs/heads/seventeen-qpr2" />
   <project path="vendor/custom" name="Yugen-AOSP-Staging/platform_vendor_custom" remote="github" revision="refs/heads/seventeen-qpr2"/>
+  <project path="device/custom/sepolicy" name="PixelOS-17/android_device_custom_sepolicy" remote="github"  revision="refs/heads/seventeen-qpr2" />
+
 
 
    <!-- Inline kernel build -->
