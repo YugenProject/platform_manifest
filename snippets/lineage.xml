@@ -7,7 +7,7 @@
             <remove-project name="platform/system/sepolicy" />
 
   <!-- LineageOS additions -->
-  <project path="packages/modules/adb" name="PixelOS-17/android_packages_modules_adb" groups="pdk" remote="github" />
+  <project path="packages/modules/adb" name="PixelOS-17/android_packages_modules_adb" groups="pdk" remote="github" revision="refs/heads/seventeen-qpr2" />
   <project path="device/lineage/sepolicy" name="PixelOS-External/android_device_lineage_sepolicy" remote="github" revision="refs/heads/seventeen-qpr2" />
   <project path="external/bash" name="PixelOS-External/android_external_bash" revision="refs/heads/seventeen-qpr2" remote="github" />
   <project path="external/conscrypt" name="PixelOS-External/android_external_conscrypt" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
@@ -30,9 +30,9 @@
   <project path="system/ca-certificates" name="PixelOS-External/android_system_ca-certificates" revision="refs/heads/seventeen-qpr2" groups="pdk" remote="github" />
   <project path="tools/extract-utils" name="PixelOS-External/android_tools_extract-utils" remote="github" revision="refs/heads/seventeen-qpr2" />
   <project path="vendor/apn" name="PixelOS-External/android_vendor_apn" revision="refs/heads/seventeen-qpr2" remote="github" />
-      <project path="hardware/google/pixel" name="PixelOS-17/android_hardware_google_pixel" groups="generic_fs,pixel,pdk-gs-arm,pdk-gs-imgtec,pdk-desktop" remote="github" />
-  <project path="hardware/google/pixel-sepolicy" name="PixelOS-17/android_hardware_google_pixel-sepolicy" groups="generic_fs,pixel,pdk-desktop" remote="github" />
-      <project path="system/sepolicy" name="PixelOS-17/android_system_sepolicy" groups="pdk" remote="github" />
+  <project path="hardware/google/pixel" name="PixelOS-17/android_hardware_google_pixel" groups="generic_fs,pixel,pdk-gs-arm,pdk-gs-imgtec,pdk-desktop" remote="github" revision="refs/heads/seventeen-qpr2" />
+  <project path="hardware/google/pixel-sepolicy" name="PixelOS-17/android_hardware_google_pixel-sepolicy" groups="generic_fs,pixel,pdk-desktop" remote="github" revision="refs/heads/seventeen-qpr2" />
+  <project path="system/sepolicy" name="PixelOS-17/android_system_sepolicy" groups="pdk" remote="github" revision="refs/heads/seventeen-qpr2" />
 
 
    <!-- Inline kernel build -->
